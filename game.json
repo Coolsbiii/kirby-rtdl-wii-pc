@@ -1,0 +1,18 @@
+{
+  "id": "RTFE01",
+  "title": "Kirby's Return to Dream Land",
+  "region": "USA (NTSC-U, 60 Hz)",
+  "revision": 0,
+  "fifo_breakpoints": false,
+  "scale": "3/1",
+  "runtime": {
+    "repository": "https://github.com/Zontex/wii-recomp.git",
+    "commit": "b4ffa87a4efb188340b9a4d87008ef670b576adc"
+  },
+  "disc": {
+    "source": "https://archive.org/download/kirbys-return-to-dream-land-usa-en-fr-es.-7z_202406/Kirby%27s%20Return%20to%20Dream%20Land%20%28USA%29%20%28En%2CFr%2CEs%29.7z",
+    "page": "https://archive.org/details/kirbys-return-to-dream-land-usa-en-fr-es.-7z_202406",
+    "size": 1248095752,
+    "sha1": "f2d449647e2c805b4b39fdb107a5320b4cfabeb9"
+  }
+}
