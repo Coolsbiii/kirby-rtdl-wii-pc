@@ -1,4 +1,4 @@
-# Mario Kart Wii launcher: a small settings window, then the game with those settings.
+# Kirby's Return to Dream Land launcher: a small settings window, then the game with those settings.
 # The settings are kept in launcher.ini beside this script; the controller attachments are
 # written into controllers.ini, so nothing is hand-edited. The defaults are what the port
 # does without a launcher: 3x (how the build was made), windowed, sound on, a Nunchuk on
@@ -60,7 +60,7 @@ function Read-Config {
 
 function Save-Config {
   $lines = @(
-    '# Mario Kart Wii launcher settings. Delete this file to go back to the defaults.',
+    '# Kirby's Return to Dream Land launcher settings. Delete this file to go back to the defaults.',
     "# picture is a scale from 1 (the Wii's own) to 4: 1, 2, 5/2 or 3/1 (how this build was made).",
     "picture = $($settings.picture)",
     "fullscreen = $($settings.fullscreen)",
@@ -125,7 +125,7 @@ function Start-Game {
 Read-Config
 
 $form = New-Object System.Windows.Forms.Form
-$form.Text = 'Mario Kart Wii'
+$form.Text = 'Kirby's Return to Dream Land'
 $form.StartPosition = 'CenterScreen'
 $form.AutoSize = $true
 $form.AutoSizeMode = 'GrowAndShrink'
@@ -237,11 +237,11 @@ if (Get-Command Get-SaveBackups -ErrorAction SilentlyContinue) {
     try {
       $keep = $script:saveCombo.SelectedIndex
       $id = New-SaveBackup $play 'manual'
-      if ($id) { [System.Windows.Forms.MessageBox]::Show($form, "Saved as $id", 'Mario Kart Wii') | Out-Null }
-      else { [System.Windows.Forms.MessageBox]::Show($form, 'There is no save yet to back up.', 'Mario Kart Wii') | Out-Null }
+      if ($id) { [System.Windows.Forms.MessageBox]::Show($form, "Saved as $id", 'Kirby's Return to Dream Land') | Out-Null }
+      else { [System.Windows.Forms.MessageBox]::Show($form, 'There is no save yet to back up.', 'Kirby's Return to Dream Land') | Out-Null }
       Update-SaveRows $keep
     } catch {
-      [System.Windows.Forms.MessageBox]::Show($form, $_.Exception.Message, 'Mario Kart Wii') | Out-Null
+      [System.Windows.Forms.MessageBox]::Show($form, $_.Exception.Message, 'Kirby's Return to Dream Land') | Out-Null
     }
   })
 
@@ -279,7 +279,7 @@ $playButton.Add_Click({
     Start-Game
     $form.Close()
   } catch {
-    [System.Windows.Forms.MessageBox]::Show($form, $_.Exception.Message, 'Mario Kart Wii') | Out-Null
+    [System.Windows.Forms.MessageBox]::Show($form, $_.Exception.Message, 'Kirby's Return to Dream Land') | Out-Null
   }
 })
 
@@ -321,7 +321,7 @@ $controlsButton.Add_Click({
     '  Start / Back             Plus / minus',
     '  Guide / Home             Home'
   ) -join [Environment]::NewLine
-  [System.Windows.Forms.MessageBox]::Show($form, $text, 'Mario Kart Wii controls') | Out-Null
+  [System.Windows.Forms.MessageBox]::Show($form, $text, 'Kirby's Return to Dream Land controls') | Out-Null
 })
 
 $buttons.Controls.Add($playButton)

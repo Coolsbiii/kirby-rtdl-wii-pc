@@ -15,5 +15,5 @@ This port stands on other people's work:
   texture loader (`runtime-extra/stb_image.h`). Public domain / MIT.
 - **[WiiBrew](https://wiibrew.org)**, YAGCD, Hector Martin and others — console docs.
 
-Mario Kart Wii is a trademark of Nintendo. This project is not affiliated with or
+Kirby's Return to Dream Land is a trademark of Nintendo. This project is not affiliated with or
 endorsed by Nintendo.

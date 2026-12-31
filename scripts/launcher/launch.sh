@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Mario Kart Wii launcher: a small settings menu, then the game with those settings.
+# Kirby's Return to Dream Land launcher: a small settings menu, then the game with those settings.
 #
 #   play/launch.sh
 #
@@ -61,7 +61,7 @@ load_config() {
 save_config() {
   local tmp="$CONFIG.tmp" p
   {
-    echo "# Mario Kart Wii launcher settings. Delete this file to go back to the defaults."
+    echo "# Kirby's Return to Dream Land launcher settings. Delete this file to go back to the defaults."
     echo "# picture is a scale from 1 (the Wii's own) to 4: 1, 2, 5/2 or 3/1 (how this build was made)."
     echo "picture = $PICTURE"
     echo "fullscreen = $FULLSCREEN"
@@ -205,7 +205,7 @@ EOF
 menu() {
   while true; do
     echo
-    echo "Mario Kart Wii"
+    echo "Kirby's Return to Dream Land"
     echo " 1) Picture size       $(picture_name "$PICTURE")"
     echo " 2) Start fullscreen   $FULLSCREEN"
     echo " 3) Sound              $SOUND"
@@ -260,5 +260,5 @@ export WII_RECOMP_SCALE="$PICTURE"
 [ "$SOUND" = no ] && export WII_RECOMP_MUTE=1
 export LD_LIBRARY_PATH="$PLAY/lib:${LD_LIBRARY_PATH:-}"
 
-echo "Starting Mario Kart Wii: $(picture_name "$PICTURE"), fullscreen $FULLSCREEN, sound $SOUND."
+echo "Starting Kirby's Return to Dream Land: $(picture_name "$PICTURE"), fullscreen $FULLSCREEN, sound $SOUND."
 exec ./wii-recomp "games/$(basename "$GAME")" "$@"

@@ -4,7 +4,7 @@ Kirby's Return to Dream Land (USA, Nintendo Wii, 2011) rebuilt as a native progr
 the console's PowerPC code is translated to C in CI and compiled, the runtime replaces the hardware, and the
 game draws through Vulkan.
 
-The USA disc (RTFE01) comes from the URL pinned in `game.json` (SHA-1 checked). Nothing from the game is in
+The USA disc (SUKE01) comes from the URL pinned in `game.json` (SHA-1 checked). Nothing from the game is in
 this repository: the disc is fetched, translated and packed in CI.
 
 ## Play (Windows)

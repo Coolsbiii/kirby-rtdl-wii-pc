@@ -22,8 +22,8 @@ jobs:
       - name: Cache the game disc
         uses: actions/cache@v4
         with:
-          path: disc/RTFE01.archive
-          key: kirby-disc-rtfe01
+          path: disc/SUKE01.archive
+          key: kirby-disc-suke01
           restore-keys: kirby-disc-
 
       - name: Install build tools and software Vulkan
@@ -100,8 +100,8 @@ jobs:
       - name: Cache the game disc
         uses: actions/cache@v4
         with:
-          path: disc/RTFE01.archive
-          key: kirby-disc-rtfe01
+          path: disc/SUKE01.archive
+          key: kirby-disc-suke01
           restore-keys: kirby-disc-
 
       - name: Build the port from the disc
@@ -160,7 +160,7 @@ jobs:
           export VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)
           export WII_RECOMP_MUTE=1 WII_RECOMP_SCALE=1
           cd win
-          timeout -k 10 150s xvfb-run -a -s "-screen 0 1280x720x24" wine wii-recomp.exe 'games\RTFE01.wrd' > "$GITHUB_WORKSPACE/wine.log" 2>&1 || true
+          timeout -k 10 150s xvfb-run -a -s "-screen 0 1280x720x24" wine wii-recomp.exe 'games\SUKE01.wrd' > "$GITHUB_WORKSPACE/wine.log" 2>&1 || true
           cd "$GITHUB_WORKSPACE"
           echo "--- wine log highlights:"
           grep -aE "drive:|title |running from|vi:|panic|fatal|crash|stop:|wine:" wine.log | head -30 || true
